@@ -184,7 +184,7 @@ tbody.collapse.in{
 ### Refereed Publications
 
 <p class="ex1" align="justify"> <b>Send Them Back? The Real Estate Consequences of Repatriations</b>  <br> Forthcoming, <em>Journal of Political Economy: Macroeconomics</em> (with <a href="https://sites.google.com/site/cortesgustavos" target="_blank"> Gustavo Cortes</a>) <br>
-<a class="button-1" role="button" href="https://doi.org/10.1016/j.inteco.2024.100536" target="_blank" style="line-height:35px; text-decoration: none">DOI <i class="fa fa-external-link"></i></a> 
+<a class="button-1" role="button" href="https://doi.org/10.1086/745267" target="_blank" style="line-height:35px; text-decoration: none">DOI <i class="fa fa-external-link"></i></a> 
 <a class="button-1" role="button" href="/files/research/mexican_repatriation_and_real_estate.pdf" target="_blank" style="line-height:35px; text-decoration: none">Working Paper <i class="fa-regular fa-file-lines"></i></a>
 <a class="button-1" role="button" href="https://www.aeaweb.org/conference/videos/2020/vinicios-sant-anna" target="_blank" style="line-height:35px; text-decoration: none">2020 AEA Interview <i class="fa fa-external-link"></i></a>
 <a class="button-1" role="button" href="https://doi.org/10.7910/DVN/V3XDDS" target="_blank" style="line-height:35px; text-decoration: none">Replication Package <i class="fa fa-external-link"></i></a>

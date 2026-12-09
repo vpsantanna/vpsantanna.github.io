@@ -141,17 +141,6 @@ tbody.collapse.in{
 
 ### Working Papers
 
-<p class="ex1" align="justify"> <b>Send Them Back? The Real Estate Consequences of Repatriations</b>  <br> Accepted, <em>Journal of Political Economy: Macroeconomics</em> (with <a href="https://sites.google.com/site/cortesgustavos" target="_blank"> Gustavo Cortes</a>) <br>
-<a class="button-1" role="button" href="/files/research/mexican_repatriation_and_real_estate.pdf" target="_blank" style="line-height:35px; text-decoration: none">Working Paper <i class="fa-regular fa-file-lines"></i></a>
-<a class="button-1" role="button" href="https://www.aeaweb.org/conference/videos/2020/vinicios-sant-anna" target="_blank" style="line-height:35px; text-decoration: none">2020 AEA Interview <i class="fa fa-external-link"></i></a>
-<a class="button-1" role="button" href="https://doi.org/10.7910/DVN/V3XDDS" target="_blank" style="line-height:35px; text-decoration: none">Replication Package <i class="fa fa-external-link"></i></a>
-<a class="button-1" role="button" data-toggle="collapse" data-target="#abs1" style="line-height:35px; text-decoration: none">Abstract +</a>
-  <div id="abs1" class="collapse">
-    <div style="padding-left: 30px;">
-   <p style="font-size:13px" align="justify">While governments increasingly adopt large-scale immigrant deportations, their consequences for housing markets and urban growth are largely unknown. We study the 1930s mass repatriation of Mexicans and its effects on U.S. housing markets. Developing a novel Census house-linking algorithm, we document that the repatriation negatively impacted U.S. cities. Mexican-occupied properties saw decreased values and rents but were not subsequently occupied by U.S.-born families. Instead, the repatriation lowered neighboring U.S.-born house values and depressed cities' real estate growth. Our findings reveal significantly negative effects on individual and aggregate housing wealth, challenging the notion that deportations benefit U.S.-born households.</p>
-  </div>
- </div></p>
-
  <p class="ex1" align="justify"> <b>Ethnic Minorities and Neighborhood Change: White Flight or White Churn?</b> <br> <em>Under Review </em> (with <a href="https://vbn.aau.dk/en/persons/147685" target="_blank"> Bence B&#248;je-Kov&#225;cs</a>, <a href="https://www.cbs.dk/en/research/departments-and-centres/department-of-economics/staff/imueco" target="_blank">Ismir Mulalic</a>, <a href="https://scholar.google.com/citations?user=UXEZZS0AAAAJ&hl=en" target="_blank">Albert Saiz</a>, and <a href="https://en.rockwoolfonden.dk/employees/marie-louise-schultz-nielsen/" target="_blank">Marie Schultz-Nielsen</a>) <br>
 <a class="button-1" role="button" href="/files/research/immigrants_and_native_flight.pdf" target="_blank" style="line-height:35px; text-decoration: none">Working Paper <i class="fa-regular fa-file-lines"></i></a>
 <a class="button-1" role="button" data-toggle="collapse" data-target="#abs6" style="line-height:35px; text-decoration: none">Abstract +</a>
@@ -193,6 +182,18 @@ tbody.collapse.in{
 <br>
 
 ### Refereed Publications
+
+<p class="ex1" align="justify"> <b>Send Them Back? The Real Estate Consequences of Repatriations</b>  <br> Forthcoming, <em>Journal of Political Economy: Macroeconomics</em> (with <a href="https://sites.google.com/site/cortesgustavos" target="_blank"> Gustavo Cortes</a>) <br>
+<a class="button-1" role="button" href="https://doi.org/10.1016/j.inteco.2024.100536" target="_blank" style="line-height:35px; text-decoration: none">DOI <i class="fa fa-external-link"></i></a> 
+<a class="button-1" role="button" href="/files/research/mexican_repatriation_and_real_estate.pdf" target="_blank" style="line-height:35px; text-decoration: none">Working Paper <i class="fa-regular fa-file-lines"></i></a>
+<a class="button-1" role="button" href="https://www.aeaweb.org/conference/videos/2020/vinicios-sant-anna" target="_blank" style="line-height:35px; text-decoration: none">2020 AEA Interview <i class="fa fa-external-link"></i></a>
+<a class="button-1" role="button" href="https://doi.org/10.7910/DVN/V3XDDS" target="_blank" style="line-height:35px; text-decoration: none">Replication Package <i class="fa fa-external-link"></i></a>
+<a class="button-1" role="button" data-toggle="collapse" data-target="#abs1" style="line-height:35px; text-decoration: none">Abstract +</a>
+  <div id="abs1" class="collapse">
+    <div style="padding-left: 30px;">
+   <p style="font-size:13px" align="justify">While governments increasingly adopt large-scale immigrant deportations, their consequences for housing markets and urban growth are largely unknown. We study the 1930s mass repatriation of Mexicans and its effects on U.S. housing markets. Developing a novel Census house-linking algorithm, we document that the repatriation negatively impacted U.S. cities. Mexican-occupied properties saw decreased values and rents but were not subsequently occupied by U.S.-born families. Instead, the repatriation lowered neighboring U.S.-born house values and depressed cities' real estate growth. Our findings reveal significantly negative effects on individual and aggregate housing wealth, challenging the notion that deportations benefit U.S.-born households.</p>
+  </div>
+ </div></p>
 
 <p class="ex1" align="justify"> <b>International Trade and Wage Inequality: Evidence from Brazil</b> <br> <em>International Economics</em>, 2024, v. 180, 100536. (with <a href="https://sites.google.com/view/lucassquarizechagas/home" target="_blank">Lucas Chagas</a>) <br>
 <a class="button-1" role="button" href="https://doi.org/10.1016/j.inteco.2024.100536" target="_blank" style="line-height:35px; text-decoration: none">DOI <i class="fa fa-external-link"></i></a> 
